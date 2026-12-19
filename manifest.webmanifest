@@ -1,0 +1,18 @@
+{
+ "id": "./",
+ "name": "جمعه | ألعاب الأصحاب",
+ "short_name": "جمعه",
+ "description": "غرفة واحدة، فريقان، وتحديات جماعية.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "lang": "ar",
+ "dir": "rtl",
+ "theme_color": "#102319",
+ "background_color": "#102319",
+ "icons": [
+  {"src":"https://al-estraha-games.daintycoil128.chatgpt.site/brand-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"https://al-estraha-games.daintycoil128.chatgpt.site/brand-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+ ]
+}
